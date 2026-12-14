@@ -1,0 +1,18 @@
+{
+  "listeners": [
+    {
+      "address": "127.0.0.1",
+      "port": 8080,
+      "https": false
+    }
+  ],
+  "app": {
+    "number_of_threads": 1,
+    "document_root": "./frontend",
+    "home_page": "index.html",
+    "client_max_body_size": "16K",
+    "log": {
+      "log_level": "INFO"
+    }
+  }
+}
